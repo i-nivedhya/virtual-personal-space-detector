@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 1.5rem;
+  background: #f0f0f0;
+  color: #333;
+}
+h1 {
+  margin-top: 1rem;
+}
+.camera-container {
+  position: relative;
+  display: inline-block;
+}
+video,
+canvas {
+  width: 640px;
+  height: 480px;
+  border: 2px solid #333;
+  background: #222;
+}
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+#status {
+  font-weight: bold;
+  margin-top: 18px;
+  font-size: 1.2rem;
+}
