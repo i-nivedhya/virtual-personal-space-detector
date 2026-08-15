@@ -82,3 +82,4 @@ Nivedhya Unnikannan: Led frontend development, audiovisual integration
 Amina K A: Backend server setup and model integration
 
 Amina K A: Testing and project documentation
+<!-- Acknowledgement: This project was developed as part of the B.Tech AI & Data Science program at Muthoot Institute of Technology and Science, Ernakulam, Kerala, 2026 -->
